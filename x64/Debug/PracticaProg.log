@@ -1,0 +1,4 @@
+﻿  animal.cpp
+C:\Users\user\source\repos\PracticaProg\PracticaProg\animal.cpp(395,17): warning C4834: удаление возвращаемого значения функции с атрибутом [[nodiscard]]
+C:\Users\user\source\repos\PracticaProg\PracticaProg\animal.cpp(442,17): warning C4834: удаление возвращаемого значения функции с атрибутом [[nodiscard]]
+  PracticaProg.vcxproj -> C:\Users\user\source\repos\PracticaProg\x64\Debug\PracticaProg.exe

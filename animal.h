@@ -1,0 +1,16 @@
+#ifndef ANIMAL_H
+#define ANIMAL_H
+void showAnimals();
+void showObservstions();
+void addAnimals();
+void addObservation();
+void deleteAnimalbyName();
+void deleteObservationbyCode();
+void editAnimalbyName();
+void editObservationbyCode();
+void createRareFile();
+void showRareFile();
+void sortAnimalsbyName();
+void mostObservedAnimal();
+void mostActiveObserver();
+#endif ANIMAL_H
